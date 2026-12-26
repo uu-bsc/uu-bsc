@@ -2,7 +2,7 @@
 
 Fourth-year Mechanical Engineering student at Bilkent University and undergraduate researcher in the [Miniature Robotics Lab](https://minirobots.bilkent.edu.tr), Ankara.
 
-I design and build robot hardware: 3D-printed sensors and series elastic actuators, soft and modular miniature robots, and the fixtures and electronics to test them. I have also worked on product design and manufacturing during internships at ASELSAN, Beko and Nanografi Mekanik.
+I design and build robot hardware, with a focus on soft, modular robots. I am developing miniature soft robots that dock magnetically, carry interchangeable sensors and are designed to explore as a swarm. I have also worked on product design and manufacturing during internships at ASELSAN, Beko and Nanografi Mekanik.
 
 [LinkedIn](https://www.linkedin.com/in/ugur-ufuk-basci) · [Portfolio on Notion](https://ugur-u-basci-bilkent-2026.notion.site/Engineering-Portfolio-7aa58926c050411e85fbda7536fc5983)
 
@@ -10,8 +10,8 @@ I design and build robot hardware: 3D-printed sensors and series elastic actuato
 
 | Project | What it is | When |
 |---|---|---|
-| [Miniature Robotics Lab](https://github.com/uu-bsc/bilkent-miniature-robotics-lab) | 3D-printed spring sensors, a series elastic actuator, and a ball-balancing table that needs no camera | Sep 2025 – present |
-| [Miniature Soft Robot Swarm](https://github.com/uu-bsc/miniature-soft-robot-swarm) | Small soft robots with interchangeable sensors for collaborative SLAM | 2026, in progress |
+| [Miniature Soft Robot Swarm](https://github.com/uu-bsc/miniature-soft-robot-swarm) | Soft modular robots with magnetic docking and interchangeable sensors, for collaborative SLAM | 2026, in progress |
+| [Miniature Robotics Lab](https://github.com/uu-bsc/bilkent-miniature-robotics-lab) | My lab research: soft modular robots, plus 3D-printed spring sensors and actuators | Sep 2025 – present |
 
 ## Projects
 
