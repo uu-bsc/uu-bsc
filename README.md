@@ -22,7 +22,6 @@ I design and build robot hardware, with a focus on soft, modular robots. I am de
 | [Lightweight Bike Pedal](https://github.com/uu-bsc/lightweight-bike-pedal) | 3:4 scale printed pedal under 15 g with a 90 kg load capacity | 2024 |
 | [Autonomous Warehouse Robot](https://github.com/uu-bsc/autonomous-warehouse-robot) | Grid-following package delivery with a custom gripper | 2024 |
 | [Search & Rescue Robot](https://github.com/uu-bsc/search-and-rescue-robot) | Conceptual design of an earthquake-response robot | 2024 |
-| [Autonomous Model Car](https://github.com/uu-bsc/autonomous-model-car) | Arduino car with obstacle detection, built with Bilkent IEEE | 2023 – 2024 |
 
 ## Internships and training
 
@@ -33,6 +32,10 @@ I design and build robot hardware, with a focus on soft, modular robots. I am de
 | [iRoboCity2030 Summer School](https://github.com/uu-bsc/irobocity2030-summer-school) | ROS 2, AI and field robotics at UC3M, Madrid | Jun 2026 |
 | [METU ROMER, KOVAN Lab](https://github.com/uu-bsc/metu-romer-kovan-lab) | Camera mount for tracking queen bees, and a 4-axis robotic arm | Aug – Sep 2025 |
 | [Nanografi Mekanik](https://github.com/uu-bsc/nanografi-manufacturing-internship) | CNC machining, welding design and inspection | Jun – Jul 2025 |
+
+## Student societies
+
+**[Bilkent IEEE](https://ieee.bilkent.edu.tr), 2023 – 2024.** Active member and peer educator. I helped build an Arduino model car that drives itself and detects obstacles, and gained hands-on experience in circuit design and soldering.
 
 ## Tools
 
